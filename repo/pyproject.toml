@@ -1,0 +1,16 @@
+[project]
+name = "offline-license-demo"
+version = "0.1.0"
+description = "Offline license demo with keygen and client verifier"
+requires-python = ">=3.9"
+dependencies = [
+  "typer>=0.9.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
